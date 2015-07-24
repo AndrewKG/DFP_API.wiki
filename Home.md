@@ -1,4 +1,4 @@
-``# **DFP API Data Extractor**
+**DFP API Data Extractor**
 DFP API Data Extractor is a code project developed in Java to help easier read-access of data using the DFP API. (“Data Extractor” in below).
 
 In one sentence: it is a tool that retrieves data from DFP instructed by an XML configuration file.
