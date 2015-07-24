@@ -8,5 +8,4 @@ Until now, writing ad hoc projects to achieve the above goal has been the common
 
 DFP API Data Extractor is designed to address these problems.  As its name indicates,  Data Extractor pulls data from DFP through its API.  
 
-## For More information
-https://docs.google.com/a/google.com/document/d/1cItNigZqI1pq5GzaQ2Xe7CdV6LVe2M7nkQVZI1HreFs/edit?usp=sharing
+## For More informationhttps://docs.google.com/a/google.com/document/d/1cItNigZqI1pq5GzaQ2Xe7CdV6LVe2M7nkQVZI1HreFs/pub
